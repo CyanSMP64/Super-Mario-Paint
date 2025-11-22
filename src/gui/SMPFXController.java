@@ -183,6 +183,13 @@ public class SMPFXController {
 
     /**
      * Lines that appear when a note is placed above the standard staff lines.
+     * High E lines.
+     */
+    @FXML
+    private HBox staffExtLinesHighE;
+
+    /**
+     * Lines that appear when a note is placed above the standard staff lines.
      * High C lines.
      */
     @FXML
@@ -204,6 +211,13 @@ public class SMPFXController {
 
     /**
      * Lines that appear when a note is placed below the standard staff lines.
+     * Low E lines.
+     */
+    @FXML
+    private HBox staffExtLinesLowE;
+
+    /**
+     * Lines that appear when a note is placed below the standard staff liens.
      * Low C lines.
      */
     @FXML
@@ -334,8 +348,8 @@ public class SMPFXController {
         });
         
         // Set up staff.
-        HBox[] staffLedgerLines = { staffExtLinesHighC, staffExtLinesHighA, staffExtLinesMiddleC,
-                staffExtLinesLowC, staffExtLinesLowA };
+        HBox[] staffLedgerLines = { staffExtLinesHighE, staffExtLinesHighC, staffExtLinesHighA, staffExtLinesMiddleC,
+                staffExtLinesLowE, staffExtLinesLowC, staffExtLinesLowA };
         StaffDisplayManager displayManager = new StaffDisplayManager(il, staffInstruments, staffAccidentals, staffMeasureLines, staffMeasureNumbers, staffLedgerLines, volumeBars, commandManager);
         staff = new Staff(this, displayManager, arrangementList);
         displayManager.initialize();

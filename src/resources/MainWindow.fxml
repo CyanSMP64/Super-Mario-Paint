@@ -17,113 +17,36 @@
   <children>
     <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b4b4b4" height="774.0" stroke="BLACK" strokeType="INSIDE" width="1026.0" />
     <BorderPane id="MainLayout" fx:id="mainLayout" blendMode="SRC_OVER" layoutX="2.0" layoutY="2.0" prefHeight="766.0" prefWidth="1022.0">
-      <bottom>
-        <Pane id="BottomPane" blendMode="SRC_OVER" prefHeight="56.0" prefWidth="1022.0" translateX="-1.0" translateY="6.0">
-          <children>
-            <ImageView fitHeight="56.0" fitWidth="1024.0" pickOnBounds="true" preserveRatio="true">
-              <image>
-                <Image preserveRatio="false" smooth="false" url="@sprites/BOTTOM_BAR.png" />
-              </image>
-            </ImageView>
-            <HBox id="HBox" alignment="CENTER" prefHeight="56.0" spacing="5.0">
-              <children>
-                <HBox id="BottomLeftBox" alignment="TOP_RIGHT" prefHeight="56.0" prefWidth="267.0">
-                  <children>
-                    <Pane prefHeight="56.0" prefWidth="228.0">
-                      <children>
-                        <HBox alignment="CENTER" prefHeight="56.0" prefWidth="228.0" spacing="14.0">
-                          <children>
-                            <ImageView fx:id="saveButton" fitHeight="28.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true" smooth="false">
-                              <image>
-                                <Image preserveRatio="false" smooth="false" url="@sprites/SAVE.png" />
-                              </image>
-                            </ImageView>
-                            <ImageView fx:id="loadButton" fitHeight="28.0" fitWidth="58.0" pickOnBounds="true" preserveRatio="true" smooth="false">
-                              <image>
-                                <Image preserveRatio="false" smooth="false" url="@sprites/LOAD.png" />
-                              </image>
-                            </ImageView>
-                            <ImageView fx:id="newButton" fitHeight="28.0" fitWidth="58.0" pickOnBounds="true" preserveRatio="true" smooth="false">
-                              <image>
-                                <Image preserveRatio="false" smooth="false" url="@sprites/NEW_SONG.png" />
-                              </image>
-                            </ImageView>
-                          </children>
-                        </HBox>
-                      </children>
-                    </Pane>
-                  </children>
-                </HBox>
-                <VBox id="VBox" alignment="TOP_CENTER" prefHeight="56.0" prefWidth="584.0" spacing="5.0">
-                  <children>
-                    <AnchorPane id="AnchorPane" prefHeight="48.0" prefWidth="623.0">
-                      <children>
-                        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#f8c090" height="32.0" layoutX="4.0" layoutY="4.0" stroke="TRANSPARENT" strokeType="INSIDE" width="614.0" />
-                        <StackPane id="StackPane" layoutY="2.0">
-                          <children>
-                            <TextField fx:id="songName" focusTraversable="false" prefHeight="30.0" prefWidth="614.0" promptText="Song Name" />
-                            <Rectangle fill="#1e90ff00" height="30.0" mouseTransparent="true" stroke="#d09048" strokeType="INSIDE" strokeWidth="2.0" width="614.0" />
-                          </children>
-                        </StackPane>
-                      </children>
-                    </AnchorPane>
-                  </children>
-                  <padding>
-                    <Insets top="8.0" />
-                  </padding>
-                </VBox>
-                <HBox id="BottomRightBox" prefHeight="56.0" prefWidth="144.0">
-                  <children>
-                    <Pane prefHeight="56.0" prefWidth="116.0">
-                      <children>
-                        <HBox alignment="CENTER" prefHeight="56.0" prefWidth="100.0">
-                          <children>
-                            <ImageView fx:id="optionsButton" fitHeight="28.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
-                              <image>
-                                <Image url="@sprites/OPTIONS.png" />
-                              </image>
-                            </ImageView>
-                          </children>
-                        </HBox>
-                      </children>
-                    </Pane>
-                  </children>
-                </HBox>
-              </children>
-            </HBox>
-          </children>
-        </Pane>
-      </bottom>
       <center>
         <Pane id="MidPane" prefHeight="200.0" prefWidth="200.0">
           <children>
-            <VBox id="MidHolder" blendMode="MULTIPLY" layoutY="-14.0" prefHeight="680.0" prefWidth="1022.0">
+            <VBox id="MidHolder" blendMode="MULTIPLY" layoutY="-3.0" prefHeight="705.0" prefWidth="1022.0">
               <children>
-                <Pane id="StaffFrame" prefHeight="479.0" prefWidth="1022.0">
+                <Pane id="StaffFrame" prefHeight="520.0" prefWidth="1022.0">
                   <children>
                     <ImageView fitHeight="720.0" fitWidth="1024.0" layoutX="0.0" layoutY="-52.0" pickOnBounds="true" translateX="-0.5" translateY="1.0">
                       <image>
                         <Image url="@sprites/INST_BACKGROUND.png" />
                       </image>
                     </ImageView>
-                    <StackPane fx:id="staffPane" prefHeight="479.0" prefWidth="1022.0">
+                    <StackPane fx:id="staffPane" prefHeight="520.0" prefWidth="1022.0">
                       <children>
-                        <Rectangle id="StaffRect" arcHeight="5.0" arcWidth="5.0" blendMode="SRC_OVER" height="472.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="2.0" width="1016.0">
+                        <Rectangle id="StaffRect" arcHeight="5.0" arcWidth="5.0" blendMode="SRC_OVER" height="515.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="2.0" width="1016.0">
                           <fill>
                             <Color blue="0.933" green="0.933" red="0.933" fx:id="x1" />
                           </fill>
                         </Rectangle>
-                        <ImageView id="" fitHeight="452.0" fitWidth="983.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true">
+                        <ImageView id="" fitHeight="500.0" fitWidth="983.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true">
                           <image>
                             <Image url="@sprites/STAFF_BG_TREBLEBASS.png" />
                           </image>
                           <StackPane.margin>
-                            <Insets top="14.0" />
+                            <Insets top="0.0" />
                           </StackPane.margin>
                         </ImageView>
                       </children>
                     </StackPane>
-                    <HBox fx:id="staffMeasureNumbers" alignment="CENTER_LEFT" layoutX="54.0" layoutY="5.0" prefHeight="12.0" prefWidth="982.0" spacing="22.0">
+                    <HBox fx:id="staffMeasureNumbers" alignment="CENTER_LEFT" layoutX="54.0" layoutY="2.0" prefHeight="12.0" prefWidth="982.0" spacing="22.0">
                       <children>
                         <HBox alignment="CENTER" prefHeight="9.0" prefWidth="42.0" />
                         <HBox alignment="CENTER" prefHeight="9.0" prefWidth="42.0" />
@@ -143,27 +66,27 @@
                         <Insets left="124.0" />
                       </padding>
                     </HBox>
-                    <HBox fx:id="staffMeasureLines" alignment="CENTER_LEFT" layoutX="54.0" layoutY="24.0" prefHeight="276.0" prefWidth="982.0" spacing="62.0">
+                    <HBox fx:id="staffMeasureLines" alignment="CENTER_LEFT" layoutX="54.0" layoutY="14.0" prefHeight="276.0" prefWidth="982.0" spacing="62.0">
                       <children>
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
-                        <ImageView fitHeight="448.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView fitHeight="496.0" fitWidth="2.0" pickOnBounds="true" preserveRatio="true" />
                       </children>
                       <padding>
                         <Insets left="144.0" />
                       </padding>
                     </HBox>
-                    <HBox fx:id="staffExtLinesHighC" alignment="CENTER_LEFT" layoutX="54.0" layoutY="-1.0" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                    <HBox fx:id="staffExtLinesHighE" alignment="CENTER_LEFT" layoutX="54.0" layoutY="-20.0" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
                       <children>
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
@@ -183,7 +106,27 @@
                         <Insets left="124.0" top="-1.0" />
                       </padding>
                     </HBox>
-                    <HBox fx:id="staffExtLinesHighA" alignment="CENTER_LEFT" layoutX="54.0" layoutY="31.0" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                    <HBox fx:id="staffExtLinesHighC" alignment="CENTER_LEFT" layoutX="54.0" layoutY="12.0" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                      <children>
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                        <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                      </children>
+                      <padding>
+                        <Insets left="124.0" top="-1.0" />
+                      </padding>
+                    </HBox>
+                    <HBox fx:id="staffExtLinesHighA" alignment="CENTER_LEFT" layoutX="54.0" layoutY="44.0" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
                       <children>
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
@@ -203,7 +146,7 @@
                         <Insets left="124.0" />
                       </padding>
                     </HBox>
-                    <HBox id="staffExtLinesLowA" fx:id="staffExtLinesMiddleC" alignment="CENTER_LEFT" layoutX="54.0" layoutY="223" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                    <HBox id="staffExtLinesLowC" fx:id="staffExtLinesMiddleC" alignment="CENTER_LEFT" layoutX="54.0" layoutY="236" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
                       <children>
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
@@ -223,7 +166,7 @@
                         <Insets left="124.0" />
                       </padding>
                     </HBox>
-                    <HBox id="staffExtLinesLowA" fx:id="staffExtLinesLowC" alignment="CENTER_LEFT" layoutX="54.0" layoutY="415" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                    <HBox id="staffExtLinesLowC" fx:id="staffExtLinesLowE" alignment="CENTER_LEFT" layoutX="54.0" layoutY="428" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
                       <children>
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
                         <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
@@ -243,89 +186,109 @@
                         <Insets left="124.0" />
                       </padding>
                     </HBox>
-                              <HBox id="staffExtLinesLowA" fx:id="staffExtLinesLowA" alignment="CENTER_LEFT" layoutX="54.0" layoutY="447" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
-                                 <children>
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                    <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
-                                 </children>
-                                 <padding>
-                                    <Insets left="124.0" />
-                                 </padding>
-                              </HBox>
-                    <HBox fx:id="staffPlayBars" alignment="CENTER_LEFT" layoutX="54.0" layoutY="23.0" prefHeight="448.0" prefWidth="982.0" spacing="8.0">
+                    <HBox id="staffExtLinesLowC" fx:id="staffExtLinesLowC" alignment="CENTER_LEFT" layoutX="54.0" layoutY="460" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                       <children>
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                       </children>
+                       <padding>
+                          <Insets left="124.0" />
+                       </padding>
+                    </HBox>
+                    <HBox id="staffExtLinesLowC" fx:id="staffExtLinesLowA" alignment="CENTER_LEFT" layoutX="54.0" layoutY="492" prefHeight="48.0" prefWidth="982.0" spacing="22.0">
+                       <children>
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                          <Rectangle height="4.0" smooth="false" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" visible="false" width="42.0" />
+                       </children>
+                       <padding>
+                          <Insets left="124.0" />
+                       </padding>
+                    </HBox>
+                    <HBox fx:id="staffPlayBars" alignment="CENTER_LEFT" layoutX="54.0" layoutY="14.0" prefHeight="492.0" prefWidth="982.0" spacing="8.0">
                       <children>
-                        <ImageView fitHeight="448.0" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
                         </ImageView>
-                        <ImageView fitHeight="448" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                        <ImageView fitHeight="492" fitWidth="56.0" pickOnBounds="true" preserveRatio="true" visible="false">
                           <image>
                             <Image preserveRatio="false" smooth="false" url="@sprites/PLAY_BAR1.png" />
                           </image>
@@ -335,10 +298,37 @@
                         <Insets left="117.0" />
                       </padding>
                     </HBox>
-                    <HBox fx:id="staffAccidentals" alignment="CENTER_LEFT" layoutX="54.0" layoutY="-5.0" prefHeight="504" prefWidth="982.0" spacing="32.0">
+                    <HBox fx:id="staffAccidentals" alignment="CENTER_LEFT" layoutX="54.0" layoutY="-200.0" prefHeight="936" prefWidth="982.0" spacing="32.0">
                       <children>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                             <StackPane prefHeight="36" prefWidth="32.0" />
                             <StackPane prefHeight="36" prefWidth="32.0" />
                             <StackPane prefHeight="36" prefWidth="32.0" />
@@ -370,400 +360,724 @@
                             <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
-                        <VBox id="VBox" alignment="CENTER" prefHeight="472" prefWidth="32.0" spacing="-20.0">
+                        <VBox id="VBox" alignment="CENTER" prefHeight="904" prefWidth="32.0" spacing="-20.0">
                           <children>
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
-                            <StackPane prefHeight="36.0" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
+                            <StackPane prefHeight="36" prefWidth="32.0" />
                           </children>
                         </VBox>
                       </children>
@@ -771,7 +1085,7 @@
                         <Insets left="105.0" />
                       </padding>
                     </HBox>
-                    <HBox fx:id="staffInstruments" alignment="CENTER_LEFT" layoutX="54.0" layoutY="-5.0" prefHeight="504" prefWidth="982">
+                    <HBox fx:id="staffInstruments" alignment="CENTER_LEFT" layoutX="54.0" layoutY="-200.0" prefHeight="936" prefWidth="982">
                       <children>
                         <VBox id="VBox" alignment="CENTER" spacing="-20.0">
                           <children>
@@ -804,45 +1118,6 @@
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
-                          </children>
-                        </VBox>
-                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
-                          <children>
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                          </children>
-                        </VBox>
-                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
-                          <children>
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
@@ -901,12 +1176,6 @@
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                          </children>
-                        </VBox>
-                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
-                          <children>
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
@@ -969,45 +1238,6 @@
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
-                          </children>
-                        </VBox>
-                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
-                          <children>
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                          </children>
-                        </VBox>
-                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
-                          <children>
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
@@ -1066,12 +1296,6 @@
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                            <StackPane prefHeight="36.0" prefWidth="64.0" />
-                          </children>
-                        </VBox>
-                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
-                          <children>
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
@@ -1134,6 +1358,33 @@
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
                           </children>
                         </VBox>
                         <VBox id="VBox" alignment="CENTER" spacing="-20.0">
@@ -1167,10 +1418,424 @@
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
                           </children>
                         </VBox>
                         <VBox id="VBox" alignment="CENTER" spacing="-20.0">
                           <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                          </children>
+                        </VBox>
+                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
+                          <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                          </children>
+                        </VBox>
+                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
+                          <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                          </children>
+                        </VBox>
+                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
+                          <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                          </children>
+                        </VBox>
+                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
+                          <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                          </children>
+                        </VBox>
+                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
+                          <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                          </children>
+                        </VBox>
+                        <VBox id="VBox" alignment="CENTER" spacing="-20.0">
+                          <children>
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
+                            <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
                             <StackPane prefHeight="36.0" prefWidth="64.0" />
@@ -1300,8 +1965,8 @@
                 </Pane>
                 <Pane id="ControlsPane" prefHeight="121.0" prefWidth="1022.0">
                   <children>
-                    <Rectangle id="ControlsRect" arcHeight="5.0" arcWidth="5.0" blendMode="SRC_OVER" fill="$x1" height="120.0" layoutX="3.0" layoutY="-3.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="2.0" width="1016.0" />
-                    <StackPane id="controls" layoutX="14.0" layoutY="0.0">
+                    <Rectangle id="ControlsRect" arcHeight="5.0" arcWidth="5.0" blendMode="SRC_OVER" fill="$x1" height="116.0" layoutX="3.0" layoutY="-3.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="2.0" width="1016.0" />
+                    <StackPane id="controls" layoutX="14.0" layoutY="7.0">
                       <children>
                         <HBox id="ControlsHolder" prefHeight="76.0" prefWidth="474.0">
                           <children>
@@ -1514,10 +2179,87 @@
           </children>
         </Pane>
       </center>
-      <top>
-        <Pane fx:id="topPane" prefHeight="64.0" prefWidth="1022.0">
+      <bottom>
+        <Pane id="BottomPane" blendMode="SRC_OVER" prefHeight="40.0" prefWidth="1022.0" translateX="-1.0" translateY="6.0">
           <children>
-            <HBox fx:id="topBoxRight" alignment="CENTER_RIGHT" layoutX="815.0" prefHeight="64.0" prefWidth="200.0" spacing="2.0">
+            <ImageView fitHeight="40.0" fitWidth="1024.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                <Image preserveRatio="false" smooth="false" url="@sprites/BOTTOM_BAR.png" />
+              </image>
+            </ImageView>
+            <HBox id="HBox" alignment="CENTER" prefHeight="40.0" spacing="5.0">
+              <children>
+                <HBox id="BottomLeftBox" alignment="TOP_RIGHT" prefHeight="40.0" prefWidth="267.0">
+                  <children>
+                    <Pane prefHeight="40.0" prefWidth="228.0">
+                      <children>
+                        <HBox alignment="CENTER" prefHeight="40.0" prefWidth="228.0" spacing="14.0">
+                          <children>
+                            <ImageView fx:id="saveButton" fitHeight="28.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true" smooth="false">
+                              <image>
+                                <Image preserveRatio="false" smooth="false" url="@sprites/SAVE.png" />
+                              </image>
+                            </ImageView>
+                            <ImageView fx:id="loadButton" fitHeight="28.0" fitWidth="58.0" pickOnBounds="true" preserveRatio="true" smooth="false">
+                              <image>
+                                <Image preserveRatio="false" smooth="false" url="@sprites/LOAD.png" />
+                              </image>
+                            </ImageView>
+                            <ImageView fx:id="newButton" fitHeight="28.0" fitWidth="58.0" pickOnBounds="true" preserveRatio="true" smooth="false">
+                              <image>
+                                <Image preserveRatio="false" smooth="false" url="@sprites/NEW_SONG.png" />
+                              </image>
+                            </ImageView>
+                          </children>
+                        </HBox>
+                      </children>
+                    </Pane>
+                  </children>
+                </HBox>
+                <VBox id="VBox" alignment="TOP_CENTER" prefHeight="40.0" prefWidth="584.0" spacing="5.0">
+                  <children>
+                    <AnchorPane id="AnchorPane" prefHeight="32.0" prefWidth="623.0">
+                      <children>
+                        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#f8c090" height="32.0" layoutX="4.0" layoutY="4.0" stroke="TRANSPARENT" strokeType="INSIDE" width="614.0" />
+                        <StackPane id="StackPane" layoutY="2.0">
+                          <children>
+                            <TextField fx:id="songName" focusTraversable="false" prefHeight="30.0" prefWidth="614.0" promptText="Song Name" />
+                            <Rectangle fill="#1e90ff00" height="30.0" mouseTransparent="true" stroke="#d09048" strokeType="INSIDE" strokeWidth="2.0" width="614.0" />
+                          </children>
+                        </StackPane>
+                      </children>
+                    </AnchorPane>
+                  </children>
+                  <padding>
+                    <Insets top="2.0" />
+                  </padding>
+                </VBox>
+                <HBox id="BottomRightBox" prefHeight="40.0" prefWidth="144.0">
+                  <children>
+                    <Pane prefHeight="40.0" prefWidth="116.0">
+                      <children>
+                        <HBox alignment="CENTER" prefHeight="40.0" prefWidth="100.0">
+                          <children>
+                            <ImageView fx:id="optionsButton" fitHeight="28.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
+                              <image>
+                                <Image url="@sprites/OPTIONS.png" />
+                              </image>
+                            </ImageView>
+                          </children>
+                        </HBox>
+                      </children>
+                    </Pane>
+                  </children>
+                </HBox>
+              </children>
+            </HBox>
+          </children>
+        </Pane>
+      </bottom>
+      <top>
+        <Pane fx:id="topPane" prefHeight="36.0" prefWidth="1022.0">
+          <children>
+            <HBox fx:id="topBoxRight" alignment="CENTER_RIGHT" layoutX="815.0" prefHeight="36.0" prefWidth="200.0" spacing="2.0">
               <children>
                 <ImageView id="" fx:id="modeButton" fitHeight="24.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
                   <image>
@@ -1532,7 +2274,7 @@
                 </StackPane>
               </children>
             </HBox>
-            <HBox fx:id="instLine" alignment="BASELINE_LEFT" layoutX="60.0" layoutY="20.0" prefHeight="28.0" prefWidth="531.0" spacing="1.0">
+            <HBox fx:id="instLine" alignment="BASELINE_LEFT" layoutX="60.0" layoutY="4.0" prefHeight="28.0" prefWidth="531.0" spacing="1.0">
               <children>
                 <ImageView fitHeight="28.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
                   <image>
@@ -1691,7 +2433,7 @@
                 </ImageView>
               </children>
             </HBox>
-            <StackPane layoutX="6.0" layoutY="14.0" prefHeight="38.0" prefWidth="52.0">
+            <StackPane layoutX="6.0" layoutY="-2.0" prefHeight="38.0" prefWidth="52.0">
               <children>
                 <ImageView fx:id="selectedInstHolder" fitHeight="32.0" fitWidth="44.0" pickOnBounds="true" preserveRatio="true">
                   <image>

@@ -56,6 +56,9 @@ public class StaffDisplayManager {
     /** This is the ImageLoader class. */
     private ImageLoader il;
 
+    /** The ledger lines at the high E of the staff. */
+    private ArrayList<Node> highE;
+
     /** The ledger lines at the high C of the staff. */
     private ArrayList<Node> highC;
 
@@ -64,6 +67,9 @@ public class StaffDisplayManager {
 
     /** The ledger lines at the middle C of the staff. */
     private ArrayList<Node> middleC;
+
+    /** The ledger lines at the low E of the staff. */
+    private ArrayList<Node> lowE;
 
     /** The ledger lines at the low C of the staff. */
     private ArrayList<Node> lowC;
@@ -222,16 +228,20 @@ public class StaffDisplayManager {
      * higher than or lower than the regular lines of the staff.
      */
     private void initializeStaffLedgerLines() {
+        highE = new ArrayList<Node>();
         highC = new ArrayList<Node>();
         highA = new ArrayList<Node>();
         middleC = new ArrayList<Node>();
+        lowE = new ArrayList<Node>();
         lowC = new ArrayList<Node>();
         lowA = new ArrayList<Node>();
-        highC.addAll(staffLedgerLines[0].getChildren());
-        highA.addAll(staffLedgerLines[1].getChildren());
-        middleC.addAll(staffLedgerLines[2].getChildren());
-        lowC.addAll(staffLedgerLines[3].getChildren());
-        lowA.addAll(staffLedgerLines[4].getChildren());
+        highE.addAll(staffLedgerLines[0].getChildren());
+        highC.addAll(staffLedgerLines[1].getChildren());
+        highA.addAll(staffLedgerLines[2].getChildren());
+        middleC.addAll(staffLedgerLines[3].getChildren());
+        lowE.addAll(staffLedgerLines[4].getChildren());
+        lowC.addAll(staffLedgerLines[5].getChildren());
+        lowA.addAll(staffLedgerLines[6].getChildren());
     }
     
     public void updateStaffLedgerLines(StaffSequence seq, int currLine) {
@@ -252,24 +262,38 @@ public class StaffDisplayManager {
                 }
             }
             
-            if (high >= Values.highC) {
+            if (high >= Values.highE) {
+                highE.get(i).setVisible(true);
+                highC.get(i).setVisible(true);
+                highA.get(i).setVisible(true);
+            } else if (high >= Values.highC) {
+                highE.get(i).setVisible(false);
                 highC.get(i).setVisible(true);
                 highA.get(i).setVisible(true);
             } else if (high >= Values.highA) {
+                highE.get(i).setVisible(false);
                 highC.get(i).setVisible(false);
                 highA.get(i).setVisible(true);
             } else {
+                highE.get(i).setVisible(false);
                 highC.get(i).setVisible(false);
                 highA.get(i).setVisible(false);
             }
 
             if (low <= Values.lowA) {
+                lowE.get(i).setVisible(true);
                 lowC.get(i).setVisible(true);
                 lowA.get(i).setVisible(true);
             } else if (low <= Values.lowC) {
+                lowE.get(i).setVisible(true);
                 lowC.get(i).setVisible(true);
                 lowA.get(i).setVisible(false);
+            } else if (low <= Values.lowE) {
+                lowE.get(i).setVisible(true);
+                lowC.get(i).setVisible(false);
+                lowA.get(i).setVisible(false);
             } else {
+                lowE.get(i).setVisible(false);
                 lowC.get(i).setVisible(false);
                 lowA.get(i).setVisible(false);
             }

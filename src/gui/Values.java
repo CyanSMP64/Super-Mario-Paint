@@ -55,22 +55,28 @@ public class Values {
      * The number of distinct steps of notes in a note line on the staff. This
      * number is typically 18.
      */
-    public static int NOTES_IN_A_LINE = 29;
+    public static int NOTES_IN_A_LINE = 56;
+
+    /** Location of the high E note. */
+    public static int highE = 44;
 
     /** Location of the high C note. */
-    public static int highC = 28;
+    public static int highC = 42;
 
     /** Location of the high A note. */
-    public static int highA = 26;
+    public static int highA = 40;
 
     /** Location of the middle C note. */
-    public static int middleC = 14;
+    public static int middleC = 28;
+
+    /** Location of the low E note. */
+    public static int lowE = 16;
 
     /** Location of the low C note. */
-    public static int lowC = 2;
+    public static int lowC = 14;
 
     /** Location of the low A note. */
-    public static int lowA = 0;
+    public static int lowA = 12;
 
     /**
      * The number of distinct lines of notes that exist on the staff. This
@@ -136,10 +142,14 @@ public class Values {
     public static final int DRUMCHANNEL = 10;
 
     /** Array of notes that we can see on the staff. */
-    public static final Note[] staffNotes = { Note.C2, Note.D2, Note.E2, Note.F2, Note.G2, Note.A2, Note.B2, Note.C3,
+    public static final Note[] staffNotes = { Note.C0, Note.D0, Note.E0, Note.F0, Note.G0, Note.A0, Note.B0, Note.C1,
+            Note.D1, Note.E1, Note.F1, Note.G1, Note.A1, Note.B1, Note.C2,
+            Note.D2, Note.E2, Note.F2, Note.G2, Note.A2, Note.B2, Note.C3,
             Note.D3, Note.E3, Note.F3, Note.G3, Note.A3, Note.B3, Note.C4,
             Note.D4, Note.E4, Note.F4, Note.G4, Note.A4, Note.B4, Note.C5,
-            Note.D5, Note.E5, Note.F5, Note.G5, Note.A5, Note.B5, Note.C6 };
+            Note.D5, Note.E5, Note.F5, Note.G5, Note.A5, Note.B5, Note.C6,
+            Note.D6, Note.E6, Note.F6, Note.G6, Note.A6, Note.B6, Note.C7,
+            Note.D7, Note.E7, Note.F7, Note.G7, Note.A7, Note.B7 };
     
 	/**
 	 * The max undo/redo stack size for recorded commands.

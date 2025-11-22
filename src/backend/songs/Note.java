@@ -9,7 +9,28 @@ package backend.songs;
  * @since 2012.08.22
  */
 public enum Note {
+    Cn1(0), Bsn2(0),
+    Csn1(1), Dbn1(1),
+    Dn1(2),
+    Dsn1(3), Ebn1(3),
+    En1(4), Fbn1(4),
+    Esn1(5), Fn1(5),
+    Fsn1(6), Gbn1(6),
+    Gn1(7),
+    Gsn1(8), Abn1(8),
+    An1(9),
+    Asn1(10), Bbn1(10),
+    Bn1(11), Cb0(11),
 
+    C0(12), Bsn1(12),
+    Cs0(13), Db0(13),
+    D0(14),
+    Ds0(15), Eb0(15),
+    E0(16), Fb0(16),
+    Es0(17), F0(17),
+    Fs0(18), Gb0(18),
+    G0(19),
+    Gs0(20), Ab0(20),
     /** Lowest note on the piano. */
     A0(21),
     As0(22), Bb0(22),
@@ -130,7 +151,27 @@ public enum Note {
     /**
      * Highest key on the piano.
      */
-    C8(108), Bs7(108);
+    C8(108), Bs7(108),
+    Cs8(109), Db8(109),
+    D8(110),
+    Ds8(111), Eb8(111),
+    E8(112), Fb8(112),
+    Es8(113), F8(113),
+    Fs8(114), Gb8(114),
+    G8(115),
+    Gs8(116), Ab8(116),
+    A8(117),
+    As8(118), Bb8(118),
+    B8(119), Cb9(119),
+
+    C9(120), Bs8(120),
+    Cs9(121), Db9(121),
+    D9(122),
+    Ds9(123), Eb9(123),
+    E9(124), Fb9(124),
+    Es9(125), F9(125),
+    Fs9(126), Gb9(126),
+    G9(127);
 
     /**
      * The int representation of a piano key.

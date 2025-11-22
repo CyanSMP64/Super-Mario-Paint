@@ -130,9 +130,37 @@ public class TextUtil {
      * @return The volume. "a" is 0 and "q" is 127.
      */
     public static int parseVolume(char s) {
-        if (s > 'r' || s < 'a')
-            return Values.MAX_VELOCITY;
-        return (int) ((s - (double) 'a') / ('q' - 'a') * Values.MAX_VELOCITY);
+        switch (s) {
+            case 'q':
+            case 'p':
+                return 127;
+            case 'o':
+            case 'n':
+                return 114;
+            case 'm':
+            case 'l':
+                return 101;
+            case 'k':
+            case 'j':
+                return 88;
+            case 'i':
+                return 76;
+            case 'h':
+            case 'g':
+                return 63;
+            case 'f':
+            case 'e':
+                return 50;
+            case 'd':
+            case 'c':
+                return 38;
+            case 'b':
+                return 25;
+            case 'a':
+                return 12;
+            default:
+                return Values.MAX_VELOCITY;
+        }
     }
 
     /**
@@ -141,7 +169,7 @@ public class TextUtil {
      * @return The position on the staff that an MPC note is located.
      */
     public static int parsePosition(char s) {
-        return Values.NOTES_IN_A_LINE - (s - 'a') - 8;
+        return Values.NOTES_IN_A_LINE - (s - 'a') - 21;
     }
 
     /**

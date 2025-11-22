@@ -352,9 +352,9 @@ public class StaffMouseEventHandler implements EventHandler<MouseEvent> {
      * @return note position based on y coord
      */
     private static int getPosition(double y){
-    	if(y < 66 || y >= 526)
+    	if(y < 35 || y >= 551)
     		return -1;
-    	return Values.NOTES_IN_A_LINE - (((int)y - 66) / 16) - 1;
+    	return Values.NOTES_IN_A_LINE - (((int)y + 147) / 16) - 1;
     }
     
 
